@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "589079042250",
+    "project_id": "flutter-firebase-a764b",
+    "storage_bucket": "flutter-firebase-a764b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589079042250:android:0623868d8c59a21505fc33",
+        "android_client_info": {
+          "package_name": "com.example.firebase_auth_demo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "589079042250-1oredn71vf1oasl71g4l2j5pe1s71vdo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.firebase_auth_demo",
+            "certificate_hash": "163a33c2388a6e2bb2d065c6e163be0c09a7e017"
+          }
+        },
+        {
+          "client_id": "589079042250-sm9aacj4j006bk8905rh39kecjdm5cgn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbGpxkaGEWRPWszr2CoZfGzGQMphyF3tE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "589079042250-sm9aacj4j006bk8905rh39kecjdm5cgn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "589079042250-4b200cd9gba23ivgiva8umjhofn07ejv.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.firebaseAuthDemo"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589079042250:android:348bb946ca5089e805fc33",
+        "android_client_info": {
+          "package_name": "com.example.firebse_crashlytics_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "589079042250-sm9aacj4j006bk8905rh39kecjdm5cgn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbGpxkaGEWRPWszr2CoZfGzGQMphyF3tE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "589079042250-sm9aacj4j006bk8905rh39kecjdm5cgn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "589079042250-4b200cd9gba23ivgiva8umjhofn07ejv.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.firebaseAuthDemo"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

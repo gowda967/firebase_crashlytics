@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>589079042250-b4pkhs03che44htsgjenutkrvbpoeiga.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.589079042250-b4pkhs03che44htsgjenutkrvbpoeiga</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>589079042250-1oredn71vf1oasl71g4l2j5pe1s71vdo.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyAjf7_Snu-5amsyPfAGx1tTq3D_8UyORrs</string>
+	<key>GCM_SENDER_ID</key>
+	<string>589079042250</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.firebseCrashlyticsApp</string>
+	<key>PROJECT_ID</key>
+	<string>flutter-firebase-a764b</string>
+	<key>STORAGE_BUCKET</key>
+	<string>flutter-firebase-a764b.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:589079042250:ios:ea0b9d1ae7c5cab205fc33</string>
+</dict>
+</plist>
